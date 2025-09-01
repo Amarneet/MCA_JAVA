@@ -1,0 +1,10 @@
+package variable;
+
+public class Constants {
+    static final double PI = 3.14159;
+
+    public static void main(String[] args) {
+        double r = 4;
+        System.out.println("Area: " + (PI * r * r));
+    }
+}
